@@ -480,6 +480,7 @@ public abstract class Base_Class {
 		            js.executeScript("window.scrollBy(0,500);"); // Scrolls down by 500 pixels
 		        } catch (Exception e) {
 		            Assert.fail("Error scrolling down: " + e.getMessage());
+		            System.out.println("extra line");
 		        }
 		    }
 
@@ -496,10 +497,7 @@ public abstract class Base_Class {
 		            Assert.fail("ERROR OCCURS DURING ALERT SENDKEYS: " + e.getMessage());
 		        }
 		    }
-		 private void demo() {
-			// TODO Auto-generated method stub
-
-		}
+		 
 		 
 }
 
