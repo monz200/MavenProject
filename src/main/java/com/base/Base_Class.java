@@ -496,7 +496,10 @@ public abstract class Base_Class {
 		            Assert.fail("ERROR OCCURS DURING ALERT SENDKEYS: " + e.getMessage());
 		        }
 		    }
-		 
+		 private void demo() {
+			// TODO Auto-generated method stub
+
+		}
 		 
 }
 
